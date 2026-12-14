@@ -1232,21 +1232,21 @@
                                 <div class="flex items-center justify-center lg:justify-end gap-1 sm:gap-1.5 font-mono text-dark dark:text-white">
                                     <!-- Days -->
                                     <div class="flex flex-col items-center bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-1.5 py-1 rounded-lg min-w-[40px] sm:min-w-[46px]">
-                                        <span id="timerDays" class="font-black text-base sm:text-lg text-primary leading-none">31</span>
+                                        <span id="timerDays" class="font-black text-base sm:text-lg text-primary leading-none">00</span>
                                         <span class="text-[8px] font-sans text-muted dark:text-slate-400 uppercase font-bold mt-0.5">Days</span>
                                     </div>
                                     <span class="font-bold text-primary text-xs">:</span>
 
                                     <!-- Hours -->
                                     <div class="flex flex-col items-center bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-1.5 py-1 rounded-lg min-w-[40px] sm:min-w-[46px]">
-                                        <span id="timerHrs" class="font-black text-base sm:text-lg text-primary leading-none">10</span>
+                                        <span id="timerHrs" class="font-black text-base sm:text-lg text-primary leading-none">00</span>
                                         <span class="text-[8px] font-sans text-muted dark:text-slate-400 uppercase font-bold mt-0.5">Hours</span>
                                     </div>
                                     <span class="font-bold text-primary text-xs">:</span>
                                     
                                     <!-- Minutes -->
                                     <div class="flex flex-col items-center bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-1.5 py-1 rounded-lg min-w-[40px] sm:min-w-[46px]">
-                                        <span id="timerMins" class="font-black text-base sm:text-lg text-primary leading-none">41</span>
+                                        <span id="timerMins" class="font-black text-base sm:text-lg text-primary leading-none">00</span>
                                         <span class="text-[8px] font-sans text-muted dark:text-slate-400 uppercase font-bold mt-0.5">Mins</span>
                                     </div>
                                     <span class="font-bold text-primary text-xs">:</span>
@@ -1586,7 +1586,7 @@
             });
 
             // ─── 100% DEVICE-INDEPENDENT & TIMEZONE-LOCKED (IST) COUNTDOWN TIMER ───
-            const TARGET_IST_TIME = new Date("2026-09-15T23:59:59+05:30").getTime();
+            const TARGET_IST_TIME = new Date("2027-01-15T23:59:59+05:30").getTime();
 
             function updateOfferTimer() {
                 const now = new Date().getTime();
